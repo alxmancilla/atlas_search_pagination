@@ -1,0 +1,22 @@
+# Secrets
+.env
+.env.local
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Locust output
+results_*.csv
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store

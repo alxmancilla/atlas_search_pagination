@@ -1,0 +1,4 @@
+locust>=2.20
+pymongo>=4.6
+dnspython>=2.4
+python-dotenv>=1.0

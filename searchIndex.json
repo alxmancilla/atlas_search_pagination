@@ -1,0 +1,41 @@
+{
+  "name": "default",
+  "definition": {
+    "mappings": {
+      "dynamic": false,
+      "fields": {
+        "title": [
+          { "type": "string", "analyzer": "lucene.standard" },
+          { "type": "token" }
+        ],
+        "content": {
+          "type": "string",
+          "analyzer": "lucene.standard"
+        },
+        "category": [
+          { "type": "stringFacet" },
+          { "type": "token" }
+        ],
+        "tags": [
+          { "type": "stringFacet" },
+          { "type": "token" }
+        ],
+        "views": { "type": "number" },
+        "rating": { "type": "number" },
+        "sequenceId": { "type": "number" },
+        "createdAt": { "type": "date" }
+      }
+    },
+    "storedSource": {
+      "include": [
+        "title",
+        "category",
+        "tags",
+        "views",
+        "rating",
+        "createdAt",
+        "sequenceId"
+      ]
+    }
+  }
+}
